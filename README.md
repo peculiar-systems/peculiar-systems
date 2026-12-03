@@ -1,8 +1,6 @@
 # Peculiar Systems
 
-**Oddly specific software.** We have explained more than 400 e-invoice validation rules. One page each.
-
-We also read the UK food register for places about to open, and let you hear your online shop the way a blind shopper does. We pick narrow problems and go all the way down.
+**Oddly specific software.** Developer tools, e-invoices, truck paperwork, unopened restaurants, unlabelled buttons.
 
 → [peculiar.systems](https://peculiar.systems) · contact@peculiar.systems
 
